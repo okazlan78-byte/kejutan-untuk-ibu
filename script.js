@@ -8,5 +8,5 @@ enterButton.addEventListener('click', () => {
   displayName.textContent = name
   gate.hidden = true
   surprise.hidden = false
-  document.title = `Halo, Ibu ${name} — dengan sayang`
+  document.title = `Halo, ${name} — dengan sayang`
 })
