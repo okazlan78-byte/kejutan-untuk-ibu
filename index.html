@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fff7f3" />
+    <meta name="description" content="Sebuah kejutan kecil untuk Ibu." />
+    <title>Untuk Ibu, dengan sayang</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+
+    <main>
+      <section class="gate" id="gate" aria-labelledby="gate-title">
+        <div class="gate-card">
+          <div class="flower-mark" aria-hidden="true">✿</div>
+          <p class="eyebrow">Ada sesuatu kecil untuk Ibu</p>
+          <h1 id="gate-title">Ibu Umy</h1>
+          <button class="primary-button enter-button" id="enter-surprise" type="button">Oke <span aria-hidden="true">→</span></button>
+        </div>
+        <span class="sparkle sparkle-one" aria-hidden="true">✧</span>
+        <span class="sparkle sparkle-two" aria-hidden="true">✦</span>
+      </section>
+
+      <section class="surprise" id="surprise" aria-labelledby="greeting" hidden>
+        <div class="surprise-inner">
+          <div class="top-note"><span aria-hidden="true">♡</span> dibuat khusus untuk Ibu</div>
+          <div class="letter-card">
+            <p class="eyebrow">Untuk orang paling istimewa</p>
+            <h1 id="greeting">Halo, <span id="display-name"></span> <span aria-hidden="true">♥</span></h1>
+            <div class="divider" aria-hidden="true"><span>✿</span></div>
+            <p class="letter-text">Selamat Hari Ibu—meski suratnya datang terlambat, rasa sayangku ke Ibu nggak pernah telat.</p>
+            <p class="letter-text">Terima kasih untuk semua perhatian, kesabaran, dan hal-hal kecil yang Ibu lakukan setiap hari. Semoga Ibu selalu sehat, bahagia, dan tahu betapa berharganya Ibu buat aku.</p>
+            <p class="signoff">Aku sayang Ibu, selalu.</p>
+            <div class="signature">Dengan cinta,<br /><span id="sender-signature">Azzlan</span></div>
+          </div>
+          <p class="footer-note">Hari Ibu boleh telat diucapkan. Sayang ke Ibu selalu tepat waktu. <span aria-hidden="true">♡</span></p>
+        </div>
+        <p class="corner-note">Ekhm, Bu… HP-nya kapan dibenerin nih? 😅</p>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
